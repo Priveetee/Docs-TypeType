@@ -1,9 +1,9 @@
-# Go server (experimental)
+# Go server
 
-TypeType Server also exists in Go: [TypeType-Server-Go](https://github.com/TypeType-Video/TypeType-Server-Go).
-It answers the same API with the same database, settings and secrets, so the web app and the
-Android and TV apps work with it unchanged. It is experimental: the Kotlin server stays the
-default, and you can switch back at any time.
+TypeType Server runs in Go: [TypeType-Server-Go](https://github.com/TypeType-Video/TypeType-Server-Go).
+New installs use it by default. It answers the same API with the same database, settings and
+secrets as the Kotlin server, so the web app and the Android and TV apps work with it unchanged.
+Installs made before it became the default keep the Kotlin server until you switch.
 
 ## Before you start {#requirements}
 
@@ -17,7 +17,7 @@ start it adds one table, `go_schema_state`, to the database and leaves everythin
 
 Back up the database first ([Backups](./maintenance#database)) if the instance is in use.
 
-## Switch to the Go server {#install}
+## Switch an older install to the Go server {#install}
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/TypeType-Video/TypeType/main/scripts/install-stack.sh | bash -s -- --server go
@@ -27,13 +27,14 @@ The installer keeps this choice on later updates. The Go server has its own vers
 follows its latest release and ignores `--version` and `--rc`. With `--beta`, it follows its
 beta images.
 
-## Switch back {#switch-back}
+## Use the Kotlin server {#switch-back}
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/TypeType-Video/TypeType/main/scripts/install-stack.sh | bash -s -- --server kotlin
 ```
 
-What the Go server wrote stays readable by the Kotlin server.
+This works for a new install as well as an existing one, and the installer keeps the choice on later
+updates. What the Go server wrote stays readable by the Kotlin server.
 
 ## By hand {#install-by-hand}
 

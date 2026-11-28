@@ -1,9 +1,10 @@
-# Servidor Go (experimental)
+# Servidor Go
 
-TypeType Server también existe en Go: [TypeType-Server-Go](https://github.com/TypeType-Video/TypeType-Server-Go).
-Responde a la misma API con la misma base de datos, los mismos ajustes y los mismos secretos, así que la
-aplicación web y las aplicaciones de Android y TV funcionan con él sin cambios. Es experimental: el
-servidor Kotlin sigue siendo el predeterminado, y puede volver a él en cualquier momento.
+TypeType Server funciona en Go: [TypeType-Server-Go](https://github.com/TypeType-Video/TypeType-Server-Go).
+Las instalaciones nuevas lo usan de forma predeterminada. Responde a la misma API con la misma base de
+datos, los mismos ajustes y los mismos secretos que el servidor Kotlin, así que la aplicación web y las
+aplicaciones de Android y TV funcionan con él sin cambios. Las instalaciones hechas antes de que fuera el
+predeterminado conservan el servidor Kotlin hasta que usted cambie.
 
 ## Antes de empezar {#requirements}
 
@@ -17,7 +18,7 @@ una tabla, `go_schema_state`, a la base de datos y deja todo lo demás como est�
 
 Haga primero una copia de la base de datos ([Copias de seguridad](./maintenance#database)) si la instancia está en uso.
 
-## Pasar al servidor Go {#install}
+## Pasar una instalación anterior al servidor Go {#install}
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/TypeType-Video/TypeType/main/scripts/install-stack.sh | bash -s -- --server go
@@ -27,13 +28,14 @@ El instalador conserva esta elección en las actualizaciones siguientes. El serv
 versiones: sigue su última versión publicada e ignora `--version` y `--rc`. Con `--beta`, sigue sus
 imágenes beta.
 
-## Volver atrás {#switch-back}
+## Usar el servidor Kotlin {#switch-back}
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/TypeType-Video/TypeType/main/scripts/install-stack.sh | bash -s -- --server kotlin
 ```
 
-Lo que el servidor Go escribió sigue siendo legible por el servidor Kotlin.
+Sirve tanto para una instalación nueva como para una existente, y el instalador conserva la elección en
+las actualizaciones siguientes. Lo que el servidor Go escribió sigue siendo legible por el servidor Kotlin.
 
 ## A mano {#install-by-hand}
 
