@@ -31,7 +31,7 @@ Choose 1, 2 or 3 [1]:
 ```
 
 Wählen Sie `2` für die Release-Kandidaten. Das Installationsskript schreibt
-`TYPETYPE_VERSION=rc` in `.env`, damit die vier TypeType-Images den Tag `:rc`
+`TYPETYPE_VERSION=rc` in `.env`, damit die TypeType-Images den Tag `:rc`
 verwenden, und holt die Stack-Dateien der Release-Kandidaten aus dem Branch `staging`.
 Führen Sie es später erneut aus, um zu wechseln: Es schlägt Ihre aktuelle Wahl als
 Standard vor. Ihre `.env`, Ports und Datenvolumes bleiben unverändert.

@@ -62,6 +62,8 @@ TYPETYPE_DOWNLOADER_IMAGE=ghcr.io/typetype-video/typetype-downloader@sha256:DOWN
 TYPETYPE_TOKEN_IMAGE=ghcr.io/typetype-video/typetype-token@sha256:TOKEN_DIGEST
 ```
 
+使用 Go 服务器时，server 的引用以 `ghcr.io/typetype-video/typetype-server-go` 开头：请把它填入 `TYPETYPE_GO_SERVER_IMAGE`，而不是 `TYPETYPE_SERVER_IMAGE`。
+
 请使用 Docker 输出的完整值，而不是示例中的占位符。然后校验恢复后的配置并重新创建部署：
 
 ```sh

@@ -24,8 +24,8 @@ Android 和 TV 应用无需任何改动即可使用。在它成为默认选项�
 curl -fsSL https://raw.githubusercontent.com/TypeType-Video/TypeType/main/scripts/install-stack.sh | bash -s -- --server go
 ```
 
-安装器会在之后的更新中保留这一选择。Go 服务器有自己的版本号：它跟随自己的最新发布版本，并忽略
-`--version` 和 `--rc`。使用 `--beta` 时，它跟随自己的 beta 镜像。
+安装器会在之后的更新中保留这一选择。Go 服务器和其他镜像一样遵循 `--version` 和 `--rc`。它的镜像从 1.21.0 起
+使用 TypeType 的版本号，所以固定在更早版本的部署会继续使用 Kotlin 服务器。使用 `--beta` 时，它跟随自己的 beta 镜像。
 
 ## 使用 Kotlin 服务器 {#switch-back}
 

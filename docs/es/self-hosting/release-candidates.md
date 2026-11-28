@@ -31,7 +31,7 @@ Choose 1, 2 or 3 [1]:
 ```
 
 Elige `2` para las versiones candidatas. El instalador escribe `TYPETYPE_VERSION=rc` en
-`.env`, para que las cuatro imágenes de TypeType usen la etiqueta `:rc`, y toma los
+`.env`, para que las imágenes de TypeType usen la etiqueta `:rc`, y toma los
 archivos del stack de las versiones candidatas de la rama `staging`. Vuelve a
 ejecutarlo más tarde para cambiar: propone tu elección actual por defecto. Tu `.env`,
 tus puertos y tus volúmenes de datos se quedan como están.
