@@ -20,6 +20,9 @@ Sauvegardez d'abord la base de données ([Sauvegardes](./maintenance#database)) 
 
 ## Passer une ancienne installation au serveur Go {#install}
 
+Si votre instance tourne encore avec le serveur Kotlin, je vous conseille de commencer la migration dès
+maintenant : le serveur Go est plus rapide, et vos retours aident à le terminer.
+
 ```sh
 curl -fsSL https://raw.githubusercontent.com/TypeType-Video/TypeType/main/scripts/install-stack.sh | bash -s -- --server go
 ```

@@ -18,6 +18,8 @@ Android 和 TV 应用无需任何改动即可使用。在它成为默认选项�
 
 ## 将旧安装切换到 Go 服务器 {#install}
 
+如果你的实例仍在运行 Kotlin 服务器，我建议现在就开始迁移：Go 服务器更快，你的反馈有助于完善它。
+
 ```sh
 curl -fsSL https://raw.githubusercontent.com/TypeType-Video/TypeType/main/scripts/install-stack.sh | bash -s -- --server go
 ```

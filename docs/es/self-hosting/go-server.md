@@ -20,6 +20,9 @@ Haga primero una copia de la base de datos ([Copias de seguridad](./maintenance#
 
 ## Pasar una instalación anterior al servidor Go {#install}
 
+Si su instancia todavía usa el servidor Kotlin, le recomiendo empezar la migración ahora: el servidor
+Go es más rápido, y sus comentarios ayudan a terminarlo.
+
 ```sh
 curl -fsSL https://raw.githubusercontent.com/TypeType-Video/TypeType/main/scripts/install-stack.sh | bash -s -- --server go
 ```

@@ -20,6 +20,9 @@ Sichern Sie zuerst die Datenbank ([Backups](./maintenance#database)), wenn die I
 
 ## Eine ältere Installation auf den Go-Server umstellen {#install}
 
+Wenn Ihre Instanz noch mit dem Kotlin-Server läuft, empfehle ich, jetzt mit der Migration zu beginnen:
+Der Go-Server ist schneller, und Ihre Rückmeldungen helfen, ihn fertigzustellen.
+
 ```sh
 curl -fsSL https://raw.githubusercontent.com/TypeType-Video/TypeType/main/scripts/install-stack.sh | bash -s -- --server go
 ```

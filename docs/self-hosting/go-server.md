@@ -19,6 +19,9 @@ Back up the database first ([Backups](./maintenance#database)) if the instance i
 
 ## Switch an older install to the Go server {#install}
 
+If your instance still runs the Kotlin server, I recommend starting the migration now: the Go
+server is faster, and your reports help finish it.
+
 ```sh
 curl -fsSL https://raw.githubusercontent.com/TypeType-Video/TypeType/main/scripts/install-stack.sh | bash -s -- --server go
 ```
