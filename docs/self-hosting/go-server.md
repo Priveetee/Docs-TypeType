@@ -1,7 +1,7 @@
-# Go server
+# Go server (beta)
 
 TypeType Server runs in Go: [TypeType-Server-Go](https://github.com/TypeType-Video/TypeType-Server-Go).
-New installs use it by default. It answers the same API with the same database, settings and
+New installs use it by default; it is in beta. It answers the same API with the same database, settings and
 secrets as the Kotlin server, so the web app and the Android and TV apps work with it unchanged.
 Installs made before it became the default keep the Kotlin server until you switch.
 
