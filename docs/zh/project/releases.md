@@ -6,6 +6,8 @@ TypeType 的各个组件独立开发，然后由中心部署组装在一起。�
 
 从 TypeType 1.15.0 起，每个组件都随 TypeType 的版本号一起发布。TypeType 1.16.0 就是 web 1.16.0、server 1.16.0、token 1.16.0 和 downloader 1.16.0，即使某个组件没有改动也一样，所以一个版本号就能说明一个实例运行的是什么。
 
+从 1.21.0 起，Go 服务器（`typetype-server-go`）也使用 TypeType 的版本号：TypeType 1.21.0 也就是 Go 服务器 1.21.0。它之前的版本使用自己的版本号，从 `0.0.1` 到 `0.0.4`。
+
 ## 开发线、staging 线与稳定线 {#development-staging-and-stable-lines}
 
 | 线 | 分支 | 镜像标签 | 用途 |
@@ -14,7 +16,7 @@ TypeType 的各个组件独立开发，然后由中心部署组装在一起。�
 | Staging | `staging` | `typetype:1.16.0-rc.N`、`typetype:rc`、... | 下一个版本的候选版本 |
 | 稳定 | `main` | `typetype:1.16.0`、`typetype:latest`、... | 已发布的自托管部署 |
 
-`typetype-server`、`typetype-token` 和 `typetype-downloader` 也有同样的标签，都位于 `ghcr.io/typetype-video/` 之下。beta 镜像带有上一个正式版本的版本号和它自己的构建号，所以 `1.15.0-beta.N` 是 1.15.0 之后的一次构建。
+`typetype-server`、`typetype-server-go`、`typetype-token` 和 `typetype-downloader` 也有同样的标签，都位于 `ghcr.io/typetype-video/` 之下。beta 镜像带有上一个正式版本的版本号和它自己的构建号，所以 `1.15.0-beta.N` 是 1.15.0 之后的一次构建。
 
 代码的 pull request 指向 `dev`。中心的 TypeType 仓库以 `main` 作为默认分支，因为它同时也是安装和发布的入口。
 

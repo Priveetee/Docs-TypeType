@@ -11,6 +11,10 @@ Depuis TypeType 1.15.0, chaque composant sort avec la version de TypeType. TypeT
 1.16.0, même quand un composant n'a pas changé : un seul numéro dit ce que fait tourner
 une instance.
 
+Le serveur Go (`typetype-server-go`) a lui aussi la version de TypeType depuis la 1.21.0 : TypeType
+1.21.0, c'est aussi le serveur Go 1.21.0. Ses versions précédentes avaient leurs propres numéros, de
+`0.0.1` à `0.0.4`.
+
 ## Lignes de développement, staging et stable {#development-staging-and-stable-lines}
 
 | Ligne | Branche | Étiquettes d'images | Rôle |
@@ -19,7 +23,7 @@ une instance.
 | Staging | `staging` | `typetype:1.16.0-rc.N`, `typetype:rc`, ... | Versions candidates de la prochaine version |
 | Stable | `main` | `typetype:1.16.0`, `typetype:latest`, ... | Stack auto-hébergée publiée |
 
-Les mêmes étiquettes existent pour `typetype-server`, `typetype-token` et
+Les mêmes étiquettes existent pour `typetype-server`, `typetype-server-go`, `typetype-token` et
 `typetype-downloader`, toutes sous `ghcr.io/typetype-video/`. Une image beta porte le
 numéro de la dernière version et son numéro de construction : `1.15.0-beta.N` est une
 construction faite après la 1.15.0.

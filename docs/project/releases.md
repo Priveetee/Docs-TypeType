@@ -10,6 +10,9 @@ Since TypeType 1.15.0, every component ships with the TypeType version. TypeType
 1.16.0 is web 1.16.0, server 1.16.0, token 1.16.0 and downloader 1.16.0, even when a
 component did not change, so one number tells what an instance runs.
 
+The Go server (`typetype-server-go`) has the TypeType version too from 1.21.0: TypeType 1.21.0 is
+also Go server 1.21.0. Its earlier releases had their own numbers, `0.0.1` to `0.0.4`.
+
 ## Development, staging and stable lines
 
 | Line | Branch | Image tags | Purpose |
@@ -18,7 +21,7 @@ component did not change, so one number tells what an instance runs.
 | Staging | `staging` | `typetype:1.16.0-rc.N`, `typetype:rc`, ... | Release candidates of the next version |
 | Stable | `main` | `typetype:1.16.0`, `typetype:latest`, ... | Released self-hosted stack |
 
-The same tags exist for `typetype-server`, `typetype-token` and `typetype-downloader`,
+The same tags exist for `typetype-server`, `typetype-server-go`, `typetype-token` and `typetype-downloader`,
 all under `ghcr.io/typetype-video/`. A beta image carries the last release number and
 its build number, so `1.15.0-beta.N` is a build made after 1.15.0.
 

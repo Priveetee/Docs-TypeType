@@ -73,6 +73,9 @@ TYPETYPE_DOWNLOADER_IMAGE=ghcr.io/typetype-video/typetype-downloader@sha256:DOWN
 TYPETYPE_TOKEN_IMAGE=ghcr.io/typetype-video/typetype-token@sha256:TOKEN_DIGEST
 ```
 
+With the Go server, the server reference starts with `ghcr.io/typetype-video/typetype-server-go`:
+put it in `TYPETYPE_GO_SERVER_IMAGE` instead of `TYPETYPE_SERVER_IMAGE`.
+
 Use the complete values printed by Docker, not the example placeholders. Then
 validate the restored configuration and recreate the stack:
 

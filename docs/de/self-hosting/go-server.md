@@ -27,9 +27,9 @@ Der Go-Server ist schneller, und Ihre Rückmeldungen helfen, ihn fertigzustellen
 curl -fsSL https://raw.githubusercontent.com/TypeType-Video/TypeType/main/scripts/install-stack.sh | bash -s -- --server go
 ```
 
-Der Installer behält diese Wahl bei späteren Updates. Der Go-Server hat eigene Versionen: Er folgt
-seiner neuesten Veröffentlichung und ignoriert `--version` und `--rc`. Mit `--beta` folgt er seinen
-Beta-Images.
+Der Installer behält diese Wahl bei späteren Updates. Der Go-Server folgt `--version` und `--rc`
+wie die anderen Images. Seine Images tragen die TypeType-Version seit 1.21.0, daher behält ein Stack,
+der auf eine ältere Version festgelegt ist, den Kotlin-Server. Mit `--beta` folgt er seinen Beta-Images.
 
 ## Den Kotlin-Server verwenden {#switch-back}
 

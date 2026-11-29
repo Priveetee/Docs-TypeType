@@ -29,7 +29,7 @@ Choose 1, 2 or 3 [1]:
 ```
 
 Pick `2` for the release candidates. The installer writes `TYPETYPE_VERSION=rc` in
-`.env`, so the four TypeType images use the `:rc` tag, and it takes the stack files of
+`.env`, so the TypeType images use the `:rc` tag, and it takes the stack files of
 the release candidates from the `staging` branch. Run it again later to switch: it
 suggests your current choice by default. Your `.env`, ports and data volumes stay as
 they are.

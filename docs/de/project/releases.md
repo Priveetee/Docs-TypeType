@@ -12,6 +12,9 @@ Seit TypeType 1.15.0 erscheint jede Komponente mit der TypeType-Version. TypeTyp
 wenn sich eine Komponente nicht geändert hat. Eine einzige Nummer sagt also, was eine
 Instanz ausführt.
 
+Auch der Go-Server (`typetype-server-go`) trägt seit 1.21.0 die TypeType-Version: TypeType 1.21.0
+ist auch Go-Server 1.21.0. Seine früheren Versionen hatten eigene Nummern, `0.0.1` bis `0.0.4`.
+
 ## Entwicklungs-, Staging- und stabile Linie {#development-staging-and-stable-lines}
 
 | Linie | Branch | Image-Tags | Zweck |
@@ -20,7 +23,7 @@ Instanz ausführt.
 | Staging | `staging` | `typetype:1.16.0-rc.N`, `typetype:rc`, ... | Release-Kandidaten der nächsten Version |
 | Stabil | `main` | `typetype:1.16.0`, `typetype:latest`, ... | Veröffentlichter Stack zum Selbsthosten |
 
-Dieselben Tags gibt es für `typetype-server`, `typetype-token` und
+Dieselben Tags gibt es für `typetype-server`, `typetype-server-go`, `typetype-token` und
 `typetype-downloader`, alle unter `ghcr.io/typetype-video/`. Ein Beta-Image trägt die
 Nummer der letzten Version und seine Build-Nummer: `1.15.0-beta.N` ist ein Build nach
 1.15.0.

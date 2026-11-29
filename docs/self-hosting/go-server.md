@@ -26,9 +26,9 @@ server is faster, and your reports help finish it.
 curl -fsSL https://raw.githubusercontent.com/TypeType-Video/TypeType/main/scripts/install-stack.sh | bash -s -- --server go
 ```
 
-The installer keeps this choice on later updates. The Go server has its own versions: it
-follows its latest release and ignores `--version` and `--rc`. With `--beta`, it follows its
-beta images.
+The installer keeps this choice on later updates. The Go server follows `--version` and `--rc`
+like the other images. Its images carry the TypeType version from 1.21.0, so a stack pinned to an
+older release keeps the Kotlin server. With `--beta`, it follows its beta images.
 
 ## Use the Kotlin server {#switch-back}
 
